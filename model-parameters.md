@@ -7,4 +7,10 @@ Example Config:
 - `multiplier = 0.5`
 - `segmentation_threshold = 0.75`
 
+Works good with:
+
+- 1280x720 Webcam
+- artifical lighting
+- untidy background
+
 ---
