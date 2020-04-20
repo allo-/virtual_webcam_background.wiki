@@ -12,5 +12,6 @@ Works good with:
 - 1280x720 Webcam
 - artifical lighting
 - untidy background
+- Person in the middle of the image, not filling the whole image.
 
 ---
